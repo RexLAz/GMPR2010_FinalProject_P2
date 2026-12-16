@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "MazeEscapeControls",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "2228ed4a-0618-40b8-92a2-68560bce243a",
+            "actions": [
+                {
+                    "name": "TogglePaths",
+                    "type": "Button",
+                    "id": "fa4c95b0-97b6-4a96-821a-9f20247ab558",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Restart",
+                    "type": "Button",
+                    "id": "a349c1b9-d55d-4573-987a-78f8d4e5f76d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "700420d1-ce35-4797-a3ff-126349f7250a",
+                    "path": "<Keyboard>/p",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TogglePaths",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8e28570f-832f-4649-9c13-7c90f450b189",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Restart",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

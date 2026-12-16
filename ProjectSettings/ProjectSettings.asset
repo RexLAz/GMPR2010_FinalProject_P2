@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  serializedVersion: 28
+  productGUID: 000c047cb1ad59119ba16db73a161611
+  companyName: Student
+  productName: Maze Escape Lite
+  activeInputHandler: 1
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  colorSpace: 0
